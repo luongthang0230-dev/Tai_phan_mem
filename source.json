@@ -1,0 +1,41 @@
+{
+  "name": "Auto Túy Giang Hồ",
+  "identifier": "vn.autovkhc.source",
+  "subtitle": "Bản cài cho iPhone",
+  "description": "Nguồn cài đặt Auto Túy Giang Hồ cho iPhone.",
+  "iconURL": "https://luongthang0230-dev.github.io/Tai_phan_mem/icon.png",
+  "website": "https://luongthang0230-dev.github.io/Tai_phan_mem",
+  "sourceURL": "https://luongthang0230-dev.github.io/Tai_phan_mem/source.json",
+  "apps": [
+    {
+      "name": "Auto Túy Giang Hồ",
+      "bundleIdentifier": "vn.autovkhc.auto",
+      "developerName": "AutoVKHC",
+      "subtitle": "iOS r3",
+      "localizedDescription": "Bản iPhone của Auto Túy Giang Hồ (iOS r3).",
+      "iconURL": "https://luongthang0230-dev.github.io/Tai_phan_mem/icon.png",
+      "version": "0.2.39",
+      "versionDate": "2026-12-06",
+      "downloadURL": "https://github.com/luongthang0230-dev/Tai_phan_mem/releases/download/v0.2.39-r3/AutoVKHC.ipa",
+      "size": 4710038,
+      "versions": [
+        {
+          "version": "0.2.39",
+          "buildVersion": "50.3",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/luongthang0230-dev/Tai_phan_mem/releases/download/v0.2.39-r3/AutoVKHC.ipa",
+          "size": 4710038,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Bản iPhone của Auto Túy Giang Hồ (iOS r3)."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Chỉ dùng khi bạn bật bg_location để giữ app chạy nền. Vị trí không được lưu hay gửi đi."
+        }
+      }
+    }
+  ],
+  "news": []
+}
